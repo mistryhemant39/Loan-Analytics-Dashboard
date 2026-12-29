@@ -40,5 +40,5 @@ Insights
 6⃣ Small business loans are the riskiest purpose, with a 25.6% charge-off rate.
 7⃣ Renters (48%) and mortgage holders (45%) make up most applicants.
 
-Screenshot/Demo
+
 
